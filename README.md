@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **Archive pending (scheduled 2026-08-16).** This superseded repository will be
+> archived once repository administration permission is available. Do not start new
+> work here. Active development moved to [`pc-style/zobacz`](https://github.com/pc-style/zobacz);
+> clone that repository and use its `main` branch for source, issues, and future changes.
+>
+> This repository is being retired because `zobacz` directly continues the same Git
+> lineage with passkey authentication and Apple Shortcuts API work. Every implementation
+> commit through [`852e70c`](https://github.com/pc-style/zobacz/commit/852e70c798b58effa7390fdf9b694b01a595c2a6)
+> is preserved byte-for-byte as an ancestor of the successor's `main` branch; this
+> repository also retains its original history.
+
 # Zobacz
 
 A PWA webapp for displaying reminder pages with GIFs and deeplinks. Designed to be triggered by iPhone shortcuts.
